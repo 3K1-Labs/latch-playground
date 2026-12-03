@@ -107,6 +107,19 @@
 - [ ] CEX integration guides
 - [ ] Ecosystem wallet partnership docs
 
+### Phase 5 — Agent Orchestration Layer
+Persistent, isolated personal agents for every smart account, running on a shared worker pool. Full design: [AGENT_ORCHESTRATION.md](./AGENT_ORCHESTRATION.md)
+- [ ] Stellar tool registry (MCP): balances, DEX quote, session policies, build + simulate, sign + submit
+- [ ] Tool test suite with no model in the loop
+- [ ] Per-user agent state: `agents` table keyed by `user_id` + `smart_account_address`
+- [ ] Agent memory: Redis short-term context, pgvector long-term recall
+- [ ] KMS-held Ed25519 session key per agent (DB stores `key_id` only)
+- [ ] Single-turn chat agent wired to tools + per-user memory
+- [ ] Two-tier model routing (fast/cheap background tier, deep-reasoning chat tier)
+- [ ] Proactive wake-up engine (Temporal or BullMQ): cron + on-chain event triggers
+- [ ] Passkey escalation for actions above session limits
+- [ ] Push notifications for agent actions
+
 ---
 
 ## SCF Form Prep

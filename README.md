@@ -191,6 +191,13 @@ latch/
 - [ ] CEX integration guides
 - [ ] Ecosystem wallet partnerships
 
+**Phase 5 — Agent Orchestration Layer** ([design](docs/AGENT_ORCHESTRATION.md))
+- [ ] MCP tool registry for Stellar (balances, quotes, simulate, sign + submit)
+- [ ] Per-user agent memory (Redis + pgvector) and KMS-held session keys
+- [ ] Chat agent with two-tier model routing
+- [ ] Proactive wake-up engine (scheduled + on-chain event triggers)
+- [ ] Passkey escalation above session limits
+
 ## License
 
 MIT
